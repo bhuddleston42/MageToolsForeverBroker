@@ -10,3 +10,5 @@ ignore:
   - tests
   - tools
   - assets
+required-dependencies:
+  - 1749675-mage-tools-forever
