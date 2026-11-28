@@ -1,26 +1,17 @@
 # Mage Tools Forever Broker
 
-Mage Tools status and settings from your LibDataBroker display.
+Keep Mage Tools Forever settings, conjure status and frame controls one click away on a LibDataBroker bar.
 
-For **World of Warcraft: Forever** (interface 16001).
+- Left-click opens Mage Tools settings.
+- Right-click prints conjure status.
+- Shift-left-click unlocks Dyre’s addon frames.
+- Shift-right-click locks those frames again.
 
-- Convenient Mage Tools settings access.
-- Conjure and tool status where supported by the installed addon.
-- Standalone companion for mage broker-bar users.
+## Setup
 
-## Requirements
+Requires [Mage Tools Forever](https://www.curseforge.com/wow/addons/mage-tools-forever). This launcher activates on mage characters. Use a LibDataBroker display such as Bazooka and enable **Mage Tools Forever**.
 
-MageToolsForever
-
-A LibDataBroker display such as Bazooka is needed to show broker controls.
-
-## Controls
-
-Use the Mage Tools Forever broker object.
-
-## Installation
-
-Install through CurseForge or extract the ZIP into your Forever Interface/AddOns folder. Keep the packaged folder name `MageToolsForever_LDB` unchanged; this also preserves existing saved settings. Enable the listed dependencies.
+[Source code](https://github.com/bhuddleston42/MageToolsForeverBroker) · [Report an issue](https://github.com/bhuddleston42/MageToolsForeverBroker/issues)
 
 ## Publishing
 
