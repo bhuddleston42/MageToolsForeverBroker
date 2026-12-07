@@ -2,6 +2,8 @@
 
 Keep Mage Tools Forever settings, conjure status and frame controls one click away on a LibDataBroker bar.
 
+![Mage Tools Forever shortcuts](https://media.forgecdn.net/attachments/2316/14/mage-tools-broker-png.png)
+
 - Left-click opens Mage Tools settings.
 - Right-click prints conjure status.
 - Shift-left-click unlocks Dyre’s addon frames.
@@ -11,7 +13,7 @@ Keep Mage Tools Forever settings, conjure status and frame controls one click aw
 
 Requires [Mage Tools Forever](https://www.curseforge.com/wow/addons/mage-tools-forever). This launcher activates on mage characters.
 
-## Put it on your bar
+## What's a broker?
 
 A broker is a small icon or live readout from an addon. Choose **Mage Tools Forever** to check conjure status on your mage.
 
