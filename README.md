@@ -15,7 +15,7 @@ Requires [Mage Tools Forever](https://www.curseforge.com/wow/addons/mage-tools-f
 
 ## What's a broker?
 
-A broker is a small icon or live readout from an addon. Choose **Mage Tools Forever** to check conjure status on your mage.
+A broker is a small icon or live readout from an addon. Hover over **Mage Tools Forever** for your total conjured food, water and mana gems and the highest rank of each in your bags.
 
 - **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
 - **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.

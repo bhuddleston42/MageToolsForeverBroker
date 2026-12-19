@@ -1,3 +1,7 @@
+## 1.1.0
+
+- Check conjured food, water and mana gem supplies and the highest available ranks on the broker.
+
 ## 1.0.1
 
 - Published the standalone Mage Tools Forever Broker companion for WoW Forever.
